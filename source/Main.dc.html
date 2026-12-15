@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fay Studios for Solar — landing page V3</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#0E1A14}a:hover{color:#0F3B2C}
+.v *{box-sizing:border-box}
+.v button{font-family:inherit;cursor:pointer;transition:transform .15s ease,background-color .25s ease,border-color .25s ease}
+.v button:active{transform:scale(.97)}
+.lift{transition:transform .35s ease,box-shadow .35s ease}.lift:hover{transform:translateY(-4px);box-shadow:0 24px 48px -28px rgba(14,26,20,.35)}
+.arw{transition:transform .25s ease}a:hover .arw{transform:translateX(3px) rotate(-45deg)}
+.v summary{cursor:pointer;list-style:none}.v summary::-webkit-details-marker{display:none}
+.pl{transition:transform .25s ease}.v details[open] .pl{transform:rotate(45deg)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+@keyframes words{0%,26%{transform:translateY(0)}33%,59%{transform:translateY(-1.25em)}66%,92%{transform:translateY(-2.5em)}100%{transform:translateY(-3.75em)}}.words{display:flex;flex-direction:column;animation:words 7.5s cubic-bezier(.7,0,.3,1) infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(197,240,90,.8)}70%{box-shadow:0 0 0 9px rgba(197,240,90,0)}100%{box-shadow:0 0 0 0 rgba(197,240,90,0)}}.live{animation:pulse 2s infinite}
+.ph{background-color:#DDE3DA;background-size:cover;background-position:center}
+.img-hero{background-image:url(/_blob/12c68e571d1de5de8204802aa188a892)}
+.img-panel{background-image:url(/_blob/2cca119e772705b9b8f4b2a687d64682)}
+.st1{background-image:url(/_blob/bc912b9e8900d1f22d36abe7415d02dc)}.img-founder{background-image:url(/_blob/bc912b9e8900d1f22d36abe7415d02dc)}.img-avatar{background-image:url(/_blob/2b5f0944f858ef3400c53c2d7f5709bf)}.st2{background-image:url(/_blob/40fd027fd7b6b0e38cee223e6ede8300)}.st3{background-image:url(/_blob/fc3650f25298d872ab46ab6ebc93c456)}.st4{background-image:url(/_blob/0d0a36ac60501fa289c0617c2c5ed836)}
+.img-field{background-image:url(/_blob/c1495dd0f9f3a5785f7c8129380b62ec)}
+.wa-bg{background:#EFEAE0 url(/_blob/3fffb72d133052cc54c58288f88b9b8b) center/750px repeat}.wa-app{background-image:url(/_blob/955645e8e4404987e7118e02c2d935ce)}
+.ti{transition:transform .5s cubic-bezier(.2,.7,.2,1)}.tile:hover .ti{transform:scale(1.06)}.tap{all:unset;cursor:pointer;display:block}
+.span2{grid-column:span 2}.mbar{display:none}
+.baarrow{transition:transform .3s ease}.ba:hover .baarrow{transform:translateX(4px)}
+.navlg{display:flex}@media (max-width:1100px){.navlg{display:none !important}}
+@media (max-width:1024px){.mbar{display:flex}}
+@media (max-width:480px){.lbl{display:none}.hbtn{padding:0 6px !important}.bacol{flex-basis:36px !important}.banum{width:36px !important;height:36px !important;font-size:14px !important}}
+@media (max-width:760px){.mbar{display:flex}.dsk{display:none !important}.span2{grid-column:auto}.baarrow{transform:rotate(90deg)}.ba:hover .baarrow{transform:rotate(90deg) translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.rise,.words,.live{animation:none}}
+</style>
+</helmet>
+<div class="v" style="font-family:'Inter',system-ui,sans-serif;color:#0E1A14;background:#FFFFFF;min-width:0;overflow-x:clip;-webkit-tap-highlight-color:transparent">
+
+<section id="top" style="padding:12px clamp(10px,1.4vw,16px) 0">
+<div class="ph img-hero" style="position:relative;border-radius:clamp(20px,2.4vw,32px);overflow:hidden;min-height:clamp(640px,52vw,780px);display:flex;flex-direction:column">
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,14,0.55) 0%,rgba(8,20,14,0.1) 60%),linear-gradient(180deg,rgba(8,20,14,0.4) 0%,rgba(8,20,14,0) 28%,rgba(8,20,14,0.2) 55%,rgba(8,20,14,0.8) 100%)"></div>
+
+<header style="position:relative;z-index:5;padding:16px clamp(12px,3vw,32px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,0.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.28);border-radius:999px;padding:8px 8px 8px 18px">
+<a href="#top" aria-label="Fay Studios for Solar, back to top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#FFFFFF">
+<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5.5" fill="#C5F05A"></circle><g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M13 1.5v3M13 21.5v3M1.5 13h3M21.5 13h3M4.9 4.9l2.1 2.1M19 19l2.1 2.1M4.9 21.1L7 19M19 7l2.1-2.1"></path></g></svg>
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(16px,2vw,18px);letter-spacing:-0.02em;white-space:nowrap">Fay Studios <span style="opacity:0.75;font-weight:400">for Solar</span></span>
+</a>
+<nav aria-label="Main" class="navlg" style="display:flex;gap:6px;font-size:14px">
+<a href="#demo" style="color:#FFFFFF;text-decoration:none;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,0.14)">Live demo</a>
+<a href="#includes" style="color:#FFFFFF;text-decoration:none;padding:9px 14px">What you get</a>
+<a href="#how" style="color:#FFFFFF;text-decoration:none;padding:9px 14px">How it works</a>
+<a href="#packages" style="color:#FFFFFF;text-decoration:none;padding:9px 14px">Packages</a>
+<a href="#faq" style="color:#FFFFFF;text-decoration:none;padding:9px 14px">FAQ</a>
+</nav>
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%20saw%20your%20solar%20website%20offer%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="hbtn" style="display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 6px 0 18px;border-radius:999px;background:#FFFFFF;color:#0E1A14;text-decoration:none;font-weight:500;font-size:14px;flex:none"><span class="lbl">Chat on WhatsApp</span><span style="width:32px;height:32px;border-radius:50%;background:#25D366;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+</div>
+</header>
+
+<div style="position:relative;z-index:2;flex:1;max-width:1240px;width:100%;margin:0 auto;padding:clamp(32px,6vw,72px) clamp(20px,3.4vw,48px) clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end;gap:28px;color:#FFFFFF">
+<div style="display:flex;flex-wrap:wrap;gap:28px 48px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:22px">
+<span class="rise" style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:13px;background:rgba(255,255,255,0.16);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.25);padding:7px 14px;border-radius:999px"><span class="live" style="width:7px;height:7px;border-radius:50%;background:#C5F05A"></span>Solar sales websites · Nigeria</span>
+<sc-if value="{{hA}}" hint-placeholder-val="{{ true }}"><h1 class="rise d1" style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(38px,6.4vw,88px);line-height:0.98;letter-spacing:-0.045em;max-width:12em">Stop answering “how much?” all day.</h1></sc-if>
+<sc-if value="{{hB}}" hint-placeholder-val="{{ false }}"><h1 class="rise d1" style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(40px,5.6vw,78px);line-height:0.98;letter-spacing:-0.045em;max-width:13em">Your solar business deserves a website that sells for you.</h1></sc-if>
+<sc-if value="{{hC}}" hint-placeholder-val="{{ false }}"><h1 class="rise d1" style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(42px,6.4vw,88px);line-height:0.98;letter-spacing:-0.045em;max-width:12em">Turn “how much?” into “where do I pay?”</h1></sc-if>
+<div class="rise d2" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-family:'Space Grotesk',sans-serif;font-size:clamp(18px,1.8vw,24px);letter-spacing:-0.02em">Your website
+<span style="display:inline-block;height:1.25em;line-height:1.25em;overflow:hidden;vertical-align:bottom;background:#C5F05A;color:#0E1A14;border-radius:10px;padding:0 10px"><span class="words"><span>proves you're legit.</span><span>quotes instantly.</span><span>sends buyers to WhatsApp.</span><span>proves you're legit.</span></span></span>
+</div>
+</div>
+<div class="rise d3" style="flex:0 1 380px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font-size:16px;line-height:1.55;color:rgba(255,255,255,0.88)">I build websites for solar installers and equipment sellers that prove you're legit, give customers an instant quote, and send ready-to-buy buyers straight to your WhatsApp.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%20saw%20your%20solar%20website%20offer%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 6px 0 22px;border-radius:999px;background:#C5F05A;color:#0E1A14;text-decoration:none;font-weight:500;font-size:15px">Chat on WhatsApp<span style="width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none"><svg width="19" height="19" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+<a href="#demo" style="display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:999px;background:rgba(255,255,255,0.16);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.35);color:#FFFFFF;text-decoration:none;font-weight:500;font-size:15px">Try the live demo ↓</a>
+</div>
+<span style="display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)"><span class="ph img-avatar" aria-hidden="true" style="width:36px;height:36px;flex:none;border-radius:50%;border:2px solid #C5F05A"></span>You'll chat directly with me, Faymous.</span>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between;border-top:1px solid rgba(255,255,255,0.25);padding-top:22px">
+<div style="display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px)">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,3vw,42px);letter-spacing:-0.04em;line-height:1">{{mw}}<span style="font-size:0.5em;opacity:0.8"> MW</span></span><span style="font-size:13px;color:rgba(255,255,255,0.8)">New solar in Nigeria, 2025</span></div>
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,3vw,42px);letter-spacing:-0.04em;line-height:1">+{{growth}}%</span><span style="font-size:13px;color:rgba(255,255,255,0.8)">On the year before</span></div>
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,3vw,42px);letter-spacing:-0.04em;line-height:1">{{shops}}+</span><span style="font-size:13px;color:rgba(255,255,255,0.8)">Solar shops in Alaba alone</span></div>
+</div>
+<div class="dsk" style="background:rgba(255,255,255,0.95);color:#0E1A14;border-radius:22px;padding:14px;display:flex;gap:14px;align-items:center;box-shadow:0 24px 50px -24px rgba(0,0,0,0.5)">
+<span style="width:64px;height:64px;border-radius:50%;background:conic-gradient(#0F3B2C 0 72%,#E6E9E4 72% 100%);display:grid;place-items:center"><span style="width:50px;height:50px;border-radius:50%;background:#FFFFFF;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:14px">5kVA</span></span>
+<span style="display:flex;flex-direction:column;gap:3px;padding-right:8px"><span style="font-size:11px;color:#5F6B65;display:flex;align-items:center;gap:6px"><span class="ph wa-app" aria-hidden="true" style="width:16px;height:16px;border-radius:4px;flex:none"></span>New quote · Lekki, Lagos</span><span style="font-family:'Space Grotesk',sans-serif;font-size:20px;letter-spacing:-0.02em">₦3,852,000</span><span style="font-size:12px;color:#5F6B65">or ₦369,150/month · sample</span></span>
+</div>
+</div>
+</div>
+</div>
+<p style="max-width:1240px;margin:10px auto 0;padding:0 clamp(20px,3.4vw,48px);font-size:11px;color:#5F6B65">Market figures: Global Solar Council via BusinessDay.</p>
+</section>
+
+<section style="padding:clamp(72px,9vw,128px) clamp(20px,4vw,40px) clamp(48px,6vw,72px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(40px,5vw,64px)">
+<div style="display:flex;flex-wrap:wrap;gap:20px 48px">
+<span style="flex:0 0 220px;display:flex;align-items:center;gap:8px;font-size:14px;align-self:flex-start;padding-top:10px"><span style="width:20px;height:20px;border-radius:50%;border:1.5px solid #0F3B2C;display:grid;place-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#0F3B2C"></span></span>The problem</span>
+<h2 style="flex:1 1 560px;margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.12;letter-spacing:-0.03em">Customers ask “how much?” <span class="ph img-panel" aria-hidden="true" style="display:inline-block;width:2.2em;height:0.9em;border-radius:999px;vertical-align:-0.08em"></span> then go quiet. <span style="color:#9AA39E">They're scared of fakes, confused by kVA, and hoping to pay small small.</span></h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px">
+<div class="lift" style="border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;background:#FFFFFF"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px;color:#5F6B65">01</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em">“How much?” — then silence.</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">You explain kVA and batteries for 30 minutes. They never reply.</p></div>
+<div class="lift" style="border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;background:#FFFFFF"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px;color:#5F6B65">02</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em">“How do I know it's original?”</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Fake panels and batteries have made customers scared of every seller, including you.</p></div>
+<div class="lift" style="border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;background:#FFFFFF"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px;color:#5F6B65">03</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em">“I don't know what I need.”</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Customers can't tell an inverter from a battery, so every sale starts from zero.</p></div>
+<div class="lift" style="background:#C5F05A;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px">04</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em">“Can I pay small small?”</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#2A3A12">Lots of buyers want instalments, and you have no clear way to offer it.</p></div>
+</div>
+</div>
+</section>
+
+<section id="demo" style="padding:0 clamp(10px,1.4vw,16px)">
+<div style="background:#0F3B2C;color:#FFFFFF;border-radius:clamp(20px,2.4vw,32px);padding:clamp(56px,7vw,104px) clamp(16px,4vw,48px)">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,64px);align-items:flex-start">
+<div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<span style="align-self:flex-start;display:flex;align-items:center;gap:8px;font-size:14px"><span class="live" style="width:8px;height:8px;border-radius:50%;background:#C5F05A"></span>Live demo</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(34px,4.4vw,58px);line-height:1;letter-spacing:-0.04em">Try what your customers will see.</h2>
+<p style="margin:0;font-size:17px;line-height:1.55;color:#B8CABF">Pick what you want to power. Get a full quote in seconds. This is the tool we build into your website.</p>
+<div style="display:flex;flex-direction:column;margin-top:8px">
+<div style="display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #2A5A47"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px;color:#C5F05A">01</span><span style="font-size:16px">Pick appliances</span></div>
+<div style="display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #2A5A47"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px;color:#C5F05A">02</span><span style="font-size:16px">Choose backup hours</span></div>
+<div style="display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #2A5A47;border-bottom:1px solid #2A5A47"><span style="font-family:'Space Grotesk',sans-serif;font-size:14px;color:#C5F05A">03</span><span style="font-size:16px">Get 3 options, a monthly price, and send it on WhatsApp</span></div>
+</div>
+<span style="align-self:flex-start;font-size:13px;color:#0E1A14;background:#E7EFE9;padding:7px 13px;border-radius:999px">Demo prices — your site uses your own prices</span>
+</div>
+
+<div style="flex:1 1 540px;min-width:0;background:#FFFFFF;color:#0E1A14;border-radius:clamp(22px,3vw,28px);padding:clamp(14px,2.4vw,28px);display:flex;flex-direction:column;gap:20px;box-shadow:0 40px 80px -40px rgba(0,0,0,0.6)">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em">Get your solar quote</span>
+<span style="display:flex;align-items:center;gap:10px;font-size:13px;color:#5F6B65">{{stepLabel}}<span style="display:flex;gap:5px"><span style="{{dot1}}"></span><span style="{{dot2}}"></span><span style="{{dot3}}"></span></span></span>
+</div>
+
+<sc-if value="{{s1}}" hint-placeholder-val="{{ true }}">
+<div class="rise" style="display:flex;flex-direction:column;gap:16px">
+<span style="font-weight:500;font-size:15px">What do you want to power?</span>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px">
+<sc-for list="{{apps}}" as="a" hint-placeholder-count="11">
+<div class="tile" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s ease,border-color .25s ease;{{a.tileStyle}}">
+<button type="button" class="tap" onClick="{{a.inc}}" aria-label="Add one {{a.name}}" style="position:relative;height:100px;overflow:hidden;{{a.imgBg}}">
+<img class="ti" src="{{a.img}}" alt="" style="width:100%;height:100%;display:block;{{a.imgStyle}}">
+<sc-if value="{{a.on}}" hint-placeholder-val="{{ false }}"><span class="rise" style="position:absolute;top:8px;right:8px;height:28px;min-width:36px;padding:0 10px;border-radius:999px;background:#C5F05A;color:#0E1A14;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:13px;line-height:1;white-space:nowrap;display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:1px;box-shadow:0 4px 10px rgba(14,26,20,0.2)"><span aria-hidden="true">×</span><span>{{a.qty}}</span></span></sc-if>
+<sc-if value="{{a.warn}}" hint-placeholder-val="{{ false }}"><span style="position:absolute;left:8px;bottom:8px;font-size:10px;font-weight:500;background:rgba(14,26,20,0.82);color:#FFFFFF;padding:3px 8px;border-radius:999px">High load</span></sc-if>
+</button>
+<div style="padding:10px 8px 10px 10px;display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;flex-direction:column;gap:1px"><span style="font-weight:500;font-size:14px;line-height:1.25">{{a.name}}</span><span style="font-family:'Space Grotesk',sans-serif;font-size:12px;color:#5F6B65">{{a.wl}}</span></div>
+<div style="display:flex;align-items:center;justify-content:space-between;background:#F3F5F1;border-radius:999px;padding:0">
+<button type="button" onClick="{{a.dec}}" aria-label="One less {{a.name}}" style="width:44px;height:44px;border-radius:50%;border:none;background:transparent;font-size:18px;color:#0E1A14">−</button>
+<span aria-live="polite" style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:16px">{{a.qty}}</span>
+<button type="button" onClick="{{a.inc}}" aria-label="One more {{a.name}}" style="width:44px;height:44px;border-radius:50%;border:none;background:#0E1A14;font-size:18px;color:#FFFFFF">+</button>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid #E6E9E4;padding-top:16px">
+<span style="display:flex;flex-wrap:wrap;align-items:center;gap:10px"><span style="font-size:14px;color:#5F6B65">{{itemsLabel}}</span><sc-if value="{{hasItems}}" hint-placeholder-val="{{ true }}"><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 10px;border-radius:999px">≈ {{invLabel}} inverter</span></sc-if></span>
+<button type="button" onClick="{{toStep2}}" style="display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 6px 0 20px;border-radius:999px;border:none;background:#0E1A14;color:#FFFFFF;font-weight:500;font-size:15px">Next: backup hours<span style="width:38px;height:38px;border-radius:50%;background:#C5F05A;display:grid;place-items:center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
+</div>
+<sc-if value="{{noneSelected}}" hint-placeholder-val="{{ false }}"><span style="font-size:14px;color:#A12B1F">Pick at least one appliance to continue.</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{s2}}" hint-placeholder-val="{{ false }}">
+<div class="rise" style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-weight:500;font-size:15px">How many hours of backup do you need?</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{hourChips}}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="min-height:44px;padding:0 18px;border-radius:999px;font-weight:500;font-size:14px;{{c.style}}">{{c.label}}</button></sc-for></div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><label for="loc3" style="font-weight:500;font-size:15px">Where are you?</label>
+<select id="loc3" value="{{loc}}" onChange="{{onLoc}}" style="min-height:48px;border-radius:14px;border:1px solid #DDE2DA;padding:0 14px;font-size:16px;font-family:inherit;background:#FFFFFF;color:#0E1A14"><sc-for list="{{states}}" as="st" hint-placeholder-count="9"><option value="{{st.v}}">{{st.l}}</option></sc-for></select></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-weight:500;font-size:15px">Monthly generator fuel spend <span style="font-weight:400;color:#5F6B65">(optional)</span></span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{fuelChips}}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{c.pick}}" aria-pressed="{{c.on}}" style="min-height:44px;padding:0 18px;border-radius:999px;font-weight:500;font-size:14px;{{c.style}}">{{c.label}}</button></sc-for></div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #E6E9E4;padding-top:16px">
+<button type="button" onClick="{{toStep1}}" style="min-height:48px;padding:0 6px;border:none;background:none;font-weight:500;font-size:15px;color:#5F6B65">← Back</button>
+<button type="button" onClick="{{toStep3}}" style="display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 6px 0 20px;border-radius:999px;border:none;background:#0E1A14;color:#FFFFFF;font-weight:500;font-size:15px">See my quote<span style="width:38px;height:38px;border-radius:50%;background:#C5F05A;display:grid;place-items:center"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{showResult}}" hint-placeholder-val="{{ false }}">
+<div class="rise" style="display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+<span style="width:84px;height:84px;flex:none;border-radius:50%;background:{{ring}};display:grid;place-items:center"><span style="width:68px;height:68px;border-radius:50%;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:18px;line-height:1">{{hours}}h</span><span style="font-size:10px;color:#5F6B65">backup</span></span></span>
+<div style="flex:1 1 240px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Space Grotesk',sans-serif;font-size:22px;line-height:1.2;letter-spacing:-0.02em">{{plainLine}}</span><span style="font-size:13px;color:#5F6B65">Recommended: {{specs}}</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:8px">
+<sc-for list="{{tiers}}" as="t" hint-placeholder-count="3">
+<button type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="text-align:left;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:6px;color:#0E1A14;{{t.style}}">
+<span style="font-size:13px;font-weight:500">{{t.name}}</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:22px;letter-spacing:-0.03em">{{t.price}}</span>
+<span style="font-size:12px;color:#3D4A43">or {{t.monthly}}/month for 12 months</span>
+<span style="font-size:12px;color:#5F6B65;border-top:1px solid rgba(14,26,20,0.1);padding-top:8px;margin-top:2px">{{t.desc}}</span>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{hasFuel}}" hint-placeholder-val="{{ true }}"><div style="background:#F3F7EC;border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.5">{{savingsLine}}</div></sc-if>
+<button type="button" onClick="{{send}}" style="display:flex;align-items:center;justify-content:center;gap:12px;min-height:56px;border-radius:999px;border:none;background:#0E1A14;color:#FFFFFF;font-weight:500;font-size:16px"><span style="width:32px;height:32px;border-radius:50%;background:#25D366;display:grid;place-items:center"><svg width="16" height="16" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span>Send quote on WhatsApp</button>
+<button type="button" onClick="{{toStep2}}" style="min-height:44px;border:none;background:none;font-weight:500;font-size:14px;color:#5F6B65">← Change backup hours</button>
+</div>
+</sc-if>
+
+<sc-if value="{{showSent}}" hint-placeholder-val="{{ false }}">
+<div class="rise" style="display:flex;flex-direction:column;gap:18px">
+<div style="border-radius:22px;overflow:hidden;border:1px solid #E6E9E4">
+<div style="background:#0F3B2C;color:#FFFFFF;padding:12px 16px;display:flex;align-items:center;gap:10px"><span style="width:34px;height:34px;border-radius:50%;background:#C5F05A"></span><span style="display:flex;flex-direction:column"><span style="font-weight:500;font-size:14px">Your business · WhatsApp</span><span style="font-size:12px;color:#B8CABF">New message from your website</span></span></div>
+<div class="wa-bg" style="padding:16px"><div class="rise d1" style="background:#FFFFFF;border-radius:4px 18px 18px 18px;padding:14px 16px;font-size:14px;line-height:1.55;white-space:pre-line;max-width:440px">{{waMsg}}</div></div>
+</div>
+<p style="margin:0;font-size:16px;line-height:1.55">That's it. Your customer just sent you a full quote request — appliances, budget, location — without a single back-and-forth.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%20just%20tried%20your%20solar%20quote%20demo.%20I%20want%20something%20like%20this%20for%20my%20business." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 6px 0 22px;border-radius:999px;background:#C5F05A;color:#0E1A14;font-weight:500;font-size:15px;text-decoration:none">I want this for my business<span style="width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none"><svg width="19" height="19" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+<button type="button" onClick="{{restart}}" style="min-height:48px;padding:0 12px;border:none;background:none;font-weight:500;font-size:15px;color:#5F6B65">Try again</button>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</section>
+
+<section id="includes" style="padding:clamp(72px,9vw,128px) clamp(20px,4vw,40px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(36px,4vw,56px)">
+<div style="display:flex;flex-wrap:wrap;gap:20px 48px">
+<span style="flex:0 0 220px;display:flex;align-items:center;gap:8px;font-size:14px;align-self:flex-start;padding-top:10px"><span style="width:20px;height:20px;border-radius:50%;border:1.5px solid #0F3B2C;display:grid;place-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#0F3B2C"></span></span>What your site includes</span>
+<h2 style="flex:1 1 560px;margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.12;letter-spacing:-0.03em">Everything a solar business needs to sell online. <span style="color:#9AA39E">Built around how solar is actually sold in Nigeria.</span></h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px">
+<div class="lift" style="background:#FFFFFF;border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#F3F5F1;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 11px;border-radius:999px">Trust</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Proof you’re legit</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Real installation gallery, dealer certificates, warranty info and reviews that make you the safe choice.</p></div>
+<div class="lift" style="background:#FFFFFF;border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#F3F5F1;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4"></path></svg></span><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 11px;border-radius:999px">Quotes</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Instant quotes</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Customers pick their appliances and get a recommended system and price.</p></div>
+<div class="lift" style="background:#C5F05A;border:1px solid #C5F05A;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.6);display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg></span><span style="font-size:12px;font-weight:500;background:rgba(255,255,255,0.6);color:#0E1A14;padding:5px 11px;border-radius:999px">Payments</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Pay small small</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#2A3A12">Every quote shows a monthly instalment option, so price stops being a deal-breaker.</p></div>
+<div class="lift" style="background:#FFFFFF;border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#F3F5F1;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"></path><path d="M21 11v6h-6"></path></svg></span><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 11px;border-radius:999px">Quotes</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Savings calculator</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Shows customers how fast solar pays for itself compared with their generator fuel.</p></div>
+<div class="lift" style="background:#FFFFFF;border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#F3F5F1;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"></path><path d="M20 4v7h-7"></path></svg></span><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 11px;border-radius:999px">Prices</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Easy price updates</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Prices changed? Update once, every quote updates.</p></div>
+<div class="lift" style="background:#FFFFFF;border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#F3F5F1;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3z"></path><path d="M5 5l3 3"></path></svg></span><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 11px;border-radius:999px">After-sales</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Customers who come back</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Maintenance bookings and warranty registration that bring customers back.</p></div>
+<div class="lift" style="background:#FFFFFF;border:1px solid #E6E9E4;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#F3F5F1;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span><span style="font-size:12px;font-weight:500;background:#F1FAD9;color:#0E1A14;padding:5px 11px;border-radius:999px">Get found</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Get found on Google</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#5F6B65">Show up when people search “solar installer near me”.</p></div>
+<div class="lift" style="background:#0F3B2C;border:1px solid #0F3B2C;color:#FFFFFF;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:240px"><div style="display:flex;justify-content:space-between;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#1E5440;display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C5F05A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"></rect><rect x="13" y="3" width="8" height="8" rx="1.5"></rect><rect x="3" y="13" width="8" height="8" rx="1.5"></rect><rect x="13" y="13" width="8" height="8" rx="1.5"></rect></svg></span><span style="font-size:12px;font-weight:500;background:#1E5440;color:#E3ECE6;padding:5px 11px;border-radius:999px">For distributors</span></div><h3 style="margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:21px;letter-spacing:-0.02em">Catalogue + trade portal</h3><p style="margin:0;font-size:15px;line-height:1.55;color:#B8CABF">Online catalogue with stock status and a trade portal for installers to order in bulk.</p></div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="ba-title" style="padding:0 clamp(10px,1.4vw,16px)">
+<div style="background:#0F3B2C;color:#FFFFFF;border-radius:clamp(20px,2.4vw,32px);padding:clamp(56px,7vw,104px) clamp(16px,4vw,48px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(197,240,90,0.18),rgba(197,240,90,0) 70%)"></div>
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px);position:relative">
+<div style="display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-end;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:640px">
+<span style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:13px;background:rgba(197,240,90,0.12);color:#C5F05A;border:1px solid rgba(197,240,90,0.3);padding:6px 12px;border-radius:999px">Before → after</span>
+<h2 id="ba-title" style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(30px,3.8vw,52px);line-height:1.05;letter-spacing:-0.035em">What changes when your website starts selling.</h2>
+</div>
+<div class="dsk" style="display:flex;gap:18px;font-size:13px;color:#B8CABF"><span style="display:flex;align-items:center;gap:8px"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:rgba(255,138,107,0.16);display:grid;place-items:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF8A6B" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>Today</span><span style="display:flex;align-items:center;gap:8px"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:#C5F05A;display:grid;place-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>With your site</span></div>
+</div>
+<ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px">
+<li class="ba rise" style="display:flex;gap:clamp(12px,2vw,24px);align-items:stretch">
+<div class="bacol" style="flex:0 0 48px;position:relative;display:flex;justify-content:center"><span class="banum" style="width:48px;height:48px;border-radius:50%;background:#C5F05A;color:#0E1A14;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:16px;box-shadow:0 0 0 6px rgba(197,240,90,0.12)">01</span><span aria-hidden="true" style="position:absolute;left:50%;top:56px;bottom:-22px;border-left:2px dashed rgba(197,240,90,0.35);transform:translateX(-1px)"></span></div>
+<div style="flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:rgba(255,255,255,0.04);border:1px solid #2A5A47;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#FFB4A0"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:rgba(255,138,107,0.16);display:grid;place-items:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF8A6B" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>The problem</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em;color:#E3ECE6">50 “how much?” DMs a day</span>
+<span style="font-size:14px;line-height:1.5;color:#9FB5A8">Hours explaining kVA to people who never reply.</span>
+</div>
+<span class="baarrow" aria-hidden="true" style="width:44px;height:44px;flex:none;border-radius:50%;background:#FFFFFF;display:grid;place-items:center;margin:0 auto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:#C5F05A;color:#0E1A14;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#2A3A12"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:#0E1A14;display:grid;place-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C5F05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>With your site</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em">Quotes arrive with all the details already filled in</span>
+<span style="font-size:14px;line-height:1.5;color:#2A3A12">Appliances, backup hours and location land straight in your WhatsApp.</span>
+</div>
+</div>
+</li>
+<li class="ba rise" style="display:flex;gap:clamp(12px,2vw,24px);align-items:stretch">
+<div class="bacol" style="flex:0 0 48px;position:relative;display:flex;justify-content:center"><span class="banum" style="width:48px;height:48px;border-radius:50%;background:#C5F05A;color:#0E1A14;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:16px;box-shadow:0 0 0 6px rgba(197,240,90,0.12)">02</span><span aria-hidden="true" style="position:absolute;left:50%;top:56px;bottom:-22px;border-left:2px dashed rgba(197,240,90,0.35);transform:translateX(-1px)"></span></div>
+<div style="flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:rgba(255,255,255,0.04);border:1px solid #2A5A47;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#FFB4A0"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:rgba(255,138,107,0.16);display:grid;place-items:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF8A6B" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>The problem</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em;color:#E3ECE6">Sending the same PDF price list again and again</span>
+<span style="font-size:14px;line-height:1.5;color:#9FB5A8">Old prices, re-quoting, and customers who get lost in the file.</span>
+</div>
+<span class="baarrow" aria-hidden="true" style="width:44px;height:44px;flex:none;border-radius:50%;background:#FFFFFF;display:grid;place-items:center;margin:0 auto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:#C5F05A;color:#0E1A14;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#2A3A12"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:#0E1A14;display:grid;place-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C5F05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>With your site</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em">Customers check prices themselves</span>
+<span style="font-size:14px;line-height:1.5;color:#2A3A12">Your prices live on your site. Change them once and every quote updates.</span>
+</div>
+</div>
+</li>
+<li class="ba rise" style="display:flex;gap:clamp(12px,2vw,24px);align-items:stretch">
+<div class="bacol" style="flex:0 0 48px;position:relative;display:flex;justify-content:center"><span class="banum" style="width:48px;height:48px;border-radius:50%;background:#C5F05A;color:#0E1A14;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:16px;box-shadow:0 0 0 6px rgba(197,240,90,0.12)">03</span><span aria-hidden="true" style="position:absolute;left:50%;top:56px;bottom:-22px;border-left:2px dashed rgba(197,240,90,0.35);transform:translateX(-1px)"></span></div>
+<div style="flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:rgba(255,255,255,0.04);border:1px solid #2A5A47;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#FFB4A0"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:rgba(255,138,107,0.16);display:grid;place-items:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF8A6B" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>The problem</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em;color:#E3ECE6">“Let me think about it”</span>
+<span style="font-size:14px;line-height:1.5;color:#9FB5A8">The full price scares them off before you can talk.</span>
+</div>
+<span class="baarrow" aria-hidden="true" style="width:44px;height:44px;flex:none;border-radius:50%;background:#FFFFFF;display:grid;place-items:center;margin:0 auto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:#C5F05A;color:#0E1A14;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#2A3A12"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:#0E1A14;display:grid;place-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C5F05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>With your site</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em">“Can I pay ₦370k a month?”</span>
+<span style="font-size:14px;line-height:1.5;color:#2A3A12">Every quote shows a monthly option, so price stops being a deal-breaker.</span>
+</div>
+</div>
+</li>
+<li class="ba rise" style="display:flex;gap:clamp(12px,2vw,24px);align-items:stretch">
+<div class="bacol" style="flex:0 0 48px;position:relative;display:flex;justify-content:center"><span class="banum" style="width:48px;height:48px;border-radius:50%;background:#C5F05A;color:#0E1A14;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:16px;box-shadow:0 0 0 6px rgba(197,240,90,0.12)">04</span></div>
+<div style="flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:rgba(255,255,255,0.04);border:1px solid #2A5A47;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#FFB4A0"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:rgba(255,138,107,0.16);display:grid;place-items:center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF8A6B" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></span>The problem</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em;color:#E3ECE6">Looking like every other shop</span>
+<span style="font-size:14px;line-height:1.5;color:#9FB5A8">200+ sellers in Alaba alone, and you all look the same.</span>
+</div>
+<span class="baarrow" aria-hidden="true" style="width:44px;height:44px;flex:none;border-radius:50%;background:#FFFFFF;display:grid;place-items:center;margin:0 auto"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E1A14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+<div style="flex:1 1 260px;min-width:0;align-self:stretch;background:#C5F05A;color:#0E1A14;border-radius:22px;padding:20px 22px;display:flex;flex-direction:column;gap:8px">
+<span style="display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:#2A3A12"><span aria-hidden="true" style="width:26px;height:26px;flex:none;border-radius:50%;background:#0E1A14;display:grid;place-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C5F05A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>With your site</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(18px,1.6vw,21px);line-height:1.25;letter-spacing:-0.015em">Looking like the safe, serious choice</span>
+<span style="font-size:14px;line-height:1.5;color:#2A3A12">Real installations, certificates and reviews, front and centre.</span>
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding:clamp(72px,9vw,128px) clamp(20px,4vw,40px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px)">
+<div style="display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-end;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:16px">
+<span style="display:flex;align-items:center;gap:8px;font-size:14px"><span style="width:20px;height:20px;border-radius:50%;border:1.5px solid #0F3B2C;display:grid;place-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#0F3B2C"></span></span>How it works</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(30px,3.8vw,52px);line-height:1.05;letter-spacing:-0.035em">From first chat to live site.</h2>
+</div>
+
+</div>
+<div style="display:flex;flex-direction:column;border-top:1px solid #E6E9E4">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<button type="button" onClick="{{s.pick}}" aria-expanded="{{s.on}}" style="text-align:left;width:100%;border:none;border-bottom:1px solid #E6E9E4;padding:clamp(18px,2vw,24px) clamp(12px,2vw,24px);display:flex;flex-wrap:wrap;gap:12px clamp(12px,3vw,32px);align-items:center;color:#0E1A14;{{s.style}}">
+<span style="font-family:'Space Grotesk',sans-serif;font-size:15px;width:36px">{{s.n}}</span>
+<sc-if value="{{s.on}}" hint-placeholder-val="{{ false }}"><span class="ph {{s.cls}} rise dsk" style="width:clamp(180px,22vw,300px);height:150px;border-radius:18px;flex:none"></span></sc-if>
+<span style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Space Grotesk',sans-serif;font-size:clamp(19px,2vw,24px);letter-spacing:-0.02em">{{s.title}}</span><sc-if value="{{s.on}}" hint-placeholder-val="{{ false }}"><span class="rise" style="font-size:15px;line-height:1.55;color:#2A3A12">{{s.text}}</span></sc-if></span>
+</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="packages" style="padding:0 clamp(20px,4vw,40px) clamp(72px,9vw,128px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px)">
+<div style="display:flex;flex-wrap:wrap;gap:20px 48px">
+<span style="flex:0 0 220px;display:flex;align-items:center;gap:8px;font-size:14px;align-self:flex-start;padding-top:10px"><span style="width:20px;height:20px;border-radius:50%;border:1.5px solid #0F3B2C;display:grid;place-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#0F3B2C"></span></span>Packages</span>
+<h2 style="flex:1 1 560px;margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.12;letter-spacing:-0.03em">Pick your starting point. <span style="color:#9AA39E">Not sure which? Chat with me and I'll recommend one in 5 minutes.</span></h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:12px;align-items:stretch">
+<div class="lift" style="border:1px solid #E6E9E4;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:20px;background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Grotesk',sans-serif;font-size:24px;letter-spacing:-0.02em">Starter</span><span style="font-size:15px;color:#5F6B65">Look legit</span></div>
+<span style="display:flex;align-items:baseline;gap:8px"><span style="font-size:14px;color:#5F6B65">from</span><span style="font-family:'Space Grotesk',sans-serif;font-size:38px;letter-spacing:-0.04em">₦250,000</span></span>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.4;border-top:1px solid #E6E9E4;padding-top:18px"><li>Credibility site</li><li>Installation portfolio &amp; certificates</li><li>WhatsApp button on every page</li><li>Google Business setup</li></ul>
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%27m%20interested%20in%20the%20Starter%20package%20for%20my%20solar%20business." target="_blank" rel="noopener" style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 6px 0 22px;border-radius:999px;border:1px solid #D5DBD2;color:#0E1A14;text-decoration:none;font-weight:500">Chat about Starter<span style="width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none"><svg width="19" height="19" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+</div>
+<div class="lift" style="background:#0F3B2C;color:#FFFFFF;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Grotesk',sans-serif;font-size:24px;letter-spacing:-0.02em">Growth</span><span style="font-size:15px;color:#B8CABF">Sell while you sleep</span></div><span style="font-size:12px;font-weight:500;background:#C5F05A;color:#0E1A14;padding:6px 11px;border-radius:999px">Most popular</span></div>
+<span style="display:flex;align-items:baseline;gap:8px"><span style="font-size:14px;color:#B8CABF">from</span><span style="font-family:'Space Grotesk',sans-serif;font-size:38px;letter-spacing:-0.04em">₦550,000</span></span>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.4;border-top:1px solid #2A5A47;padding-top:18px;color:#E3ECE6"><li>Everything in Starter</li><li>Appliance quote calculator</li><li>Quotes sent to your WhatsApp</li><li>Savings calculator</li><li>Instalment price on every quote</li></ul>
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%27m%20interested%20in%20the%20Growth%20package%20for%20my%20solar%20business." target="_blank" rel="noopener" style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 6px 0 22px;border-radius:999px;background:#C5F05A;color:#0E1A14;text-decoration:none;font-weight:500">Chat about Growth<span style="width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none"><svg width="19" height="19" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+</div>
+<div class="lift" style="border:1px solid #E6E9E4;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:20px;background:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Space Grotesk',sans-serif;font-size:24px;letter-spacing:-0.02em">Pro</span><span style="font-size:15px;color:#5F6B65">Run the business</span></div>
+<span style="display:flex;align-items:baseline;gap:8px"><span style="font-size:14px;color:#5F6B65">from</span><span style="font-family:'Space Grotesk',sans-serif;font-size:38px;letter-spacing:-0.04em">₦850,000</span></span>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.4;border-top:1px solid #E6E9E4;padding-top:18px"><li>Everything in Growth</li><li>Admin price editor</li><li>Maintenance bookings</li><li>Warranty registration</li><li>Trade portal for distributors</li></ul>
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%27m%20interested%20in%20the%20Pro%20package%20for%20my%20solar%20business." target="_blank" rel="noopener" style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 6px 0 22px;border-radius:999px;border:1px solid #D5DBD2;color:#0E1A14;text-decoration:none;font-weight:500">Chat about Pro<span style="width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none"><svg width="19" height="19" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+</div>
+</div>
+<p style="margin:0;font-size:14px;color:#5F6B65">Optional monthly care plan for price updates, small changes and regular checks. Ask me about it on WhatsApp.</p>
+</div>
+</section>
+
+<section style="padding:0 clamp(20px,4vw,40px) clamp(72px,9vw,128px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,56px);align-items:stretch">
+<div class="ph img-founder" style="flex:0 1 420px;min-width:0;min-height:460px;border-radius:28px;position:relative;overflow:hidden;background-position:center 30%">
+<div style="position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,0.94);border-radius:18px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center"><span style="display:flex;flex-direction:column"><span style="font-weight:500;font-size:15px">Faymous</span><span style="font-size:12px;color:#5F6B65">Product designer · Fay Studios</span></span><span class="live" style="width:10px;height:10px;border-radius:50%;background:#C5F05A"></span></div>
+</div>
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:22px;justify-content:center">
+<span style="display:flex;align-items:center;gap:8px;font-size:14px"><span style="width:20px;height:20px;border-radius:50%;border:1.5px solid #0F3B2C;display:grid;place-items:center"><span style="width:6px;height:6px;border-radius:50%;background:#0F3B2C"></span></span>Who's behind this</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(30px,3.8vw,52px);line-height:1.05;letter-spacing:-0.035em">Hi, I'm Faymous.</h2>
+<p style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(19px,1.8vw,24px);line-height:1.35;letter-spacing:-0.015em">I'm a product designer. I design digital products so people actually use them and take action. <span style="color:#9AA39E">Right now I'm focused on one industry, solar, because it's growing fast and the businesses in it deserve better tools than WhatsApp chats and PDF price lists.</span></p>
+</div>
+</div>
+</section>
+
+<section id="faq" style="padding:0 clamp(20px,4vw,40px) clamp(72px,9vw,128px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px 64px">
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(30px,3.8vw,52px);line-height:1.05;letter-spacing:-0.035em">Questions, answered.</h2>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:12px"><span style="display:flex;align-items:center;gap:12px"><span class="ph img-avatar" aria-hidden="true" style="width:44px;height:44px;flex:none;border-radius:50%;border:2px solid #C5F05A"></span><span style="font-weight:500">Still have a question?</span></span><span style="font-size:15px;color:#5F6B65;line-height:1.5">Ask me directly on WhatsApp.</span><a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%20saw%20your%20solar%20website%20offer%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:#0E1A14;color:#FFFFFF;text-decoration:none;font-weight:500;font-size:14px"><svg width="18" height="18" viewBox="0 0 720 720" aria-hidden="true"><path fill="#25D366" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#25D366" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg>Chat on WhatsApp</a></div>
+</div>
+<div style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column">
+<details style="border-top:1px solid #E6E9E4;padding:22px 0"><summary style="display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px">How long does it take?<span class="pl" aria-hidden="true" style="font-size:24px;line-height:1;font-weight:300">+</span></summary><p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#5F6B65">Usually 1–2 weeks, depending on the package. I'll confirm your exact timeline on our first chat.</p></details>
+<details style="border-top:1px solid #E6E9E4;padding:22px 0"><summary style="display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px">Can I update prices myself?<span class="pl" aria-hidden="true" style="font-size:24px;line-height:1;font-weight:300">+</span></summary><p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#5F6B65">Yes. On Growth and Pro you get a simple page to change prices, and every quote updates automatically. On Starter, just send me your new prices on WhatsApp and I'll update them for you.</p></details>
+<details style="border-top:1px solid #E6E9E4;padding:22px 0"><summary style="display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px">Do I need to buy hosting or a domain?<span class="pl" aria-hidden="true" style="font-size:24px;line-height:1;font-weight:300">+</span></summary><p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#5F6B65">Yes. You'll need a domain (your web address, like yourbusiness.ng) and hosting (where the site lives online). Don't worry about the technical part: I'll tell you exactly what to buy and set everything up for you.</p></details>
+<details style="border-top:1px solid #E6E9E4;padding:22px 0"><summary style="display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px">How do I pay?<span class="pl" aria-hidden="true" style="font-size:24px;line-height:1;font-weight:300">+</span></summary><p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#5F6B65">50% to start, 50% before launch. You pay half once we agree on your plan, so I can start designing. You pay the other half after you've reviewed and approved the finished site, just before it goes live. Payment is by bank transfer.</p></details>
+<details style="border-top:1px solid #E6E9E4;padding:22px 0"><summary style="display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px">I'm not in Lagos. Can you still work with me?<span class="pl" aria-hidden="true" style="font-size:24px;line-height:1;font-weight:300">+</span></summary><p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#5F6B65">Yes, everything is done remotely over WhatsApp and calls.</p></details>
+<details style="border-top:1px solid #E6E9E4;border-bottom:1px solid #E6E9E4;padding:22px 0"><summary style="display:flex;justify-content:space-between;gap:16px;font-weight:500;font-size:17px">What happens after launch?<span class="pl" aria-hidden="true" style="font-size:24px;line-height:1;font-weight:300">+</span></summary><p style="margin:12px 0 0;font-size:15px;line-height:1.6;color:#5F6B65">I don't disappear after launch. I keep supporting you to make sure your website stays up to date, keeps working properly and keeps turning visitors into customers. Ask me about the optional monthly care plan, which covers price updates, small changes and regular checks as your business grows.</p></details>
+</div>
+</div>
+</section>
+
+<section style="padding:0 clamp(20px,4vw,40px) clamp(48px,6vw,80px)">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px">
+<span style="display:inline-flex;align-items:center;gap:10px;border:1px solid #E6E9E4;border-radius:999px;padding:5px 14px 5px 5px;font-size:14px"><span class="ph img-avatar" aria-hidden="true" style="width:36px;height:36px;flex:none;border-radius:50%;border:2px solid #FFFFFF"></span>Faymous · Fay Studios</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:clamp(36px,5.2vw,72px);line-height:1;letter-spacing:-0.045em;max-width:13em">Your next customer is already searching for solar.</h2>
+<p style="margin:0;font-size:18px;color:#5F6B65">Let's make sure they find you and trust you.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px">
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%27m%20ready%20to%20talk%20about%20a%20website%20for%20my%20solar%20business." target="_blank" rel="noopener" class="wabig" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(100%,520px);min-height:64px;padding:0 8px 0 28px;border-radius:999px;background:#C5F05A;color:#0E1A14;text-decoration:none;font-weight:500;font-size:18px;box-shadow:0 18px 40px -18px rgba(14,26,20,0.45)">Chat on WhatsApp<span class="waic" style="width:50px;height:50px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none"><svg width="22" height="22" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+</div>
+<div class="ph img-field" style="width:100%;height:clamp(260px,30vw,420px);border-radius:28px;margin-top:clamp(24px,3vw,40px);position:relative"></div>
+</div>
+</section>
+
+<footer style="padding:0 clamp(10px,1.4vw,16px) 12px">
+<div style="background:#0F3B2C;color:#FFFFFF;border-radius:clamp(20px,2.4vw,32px);padding:clamp(40px,5vw,64px) clamp(20px,4vw,48px) 0;overflow:hidden">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;font-size:14px;color:#B8CABF">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:300px"><span style="font-family:'Space Grotesk',sans-serif;font-size:18px;color:#FFFFFF">Fay Studios <span style="opacity:0.7">for Solar</span></span><span style="line-height:1.5">Solar sales websites for Nigerian installers and equipment sellers.</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:48px">
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:#FFFFFF">Page</span><a href="#demo" style="color:#B8CABF;text-decoration:none">Live demo</a><a href="#packages" style="color:#B8CABF;text-decoration:none">Packages</a><a href="#faq" style="color:#B8CABF;text-decoration:none">FAQ</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="color:#FFFFFF">Contact</span><a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%20saw%20your%20solar%20website%20offer%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" style="color:#B8CABF;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 720 720" aria-hidden="true"><path fill="#25D366" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#25D366" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg>+234 810 478 7081</a></div>
+</div>
+</div>
+<div style="max-width:1200px;margin:32px auto 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;color:#8FA99A;border-top:1px solid #2A5A47;padding-top:20px"><span>© 2026 Fay Studios · Lagos, Nigeria</span><span>Lagos · remote nationwide</span></div>
+<div aria-hidden="true" style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:clamp(48px,13vw,200px);letter-spacing:-0.06em;line-height:1;text-align:center;color:#C5F05A;margin-top:clamp(24px,3vw,40px);padding-bottom:clamp(20px,3vw,40px);white-space:nowrap">Fay Studios</div>
+</div>
+</footer>
+
+<div class="mbar" style="position:sticky;bottom:0;z-index:50;padding:10px 14px 14px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,0.96) 30%)">
+<a href="https://wa.me/2348104787081?text=Hi%20Faymous%2C%20I%20saw%20your%20solar%20website%20offer%20and%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" style="flex:1;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:0 6px 0 22px;border-radius:999px;background:#0E1A14;color:#FFFFFF;text-decoration:none;font-weight:500;font-size:16px;box-shadow:0 14px 30px -14px rgba(14,26,20,0.6)">Chat on WhatsApp<span style="width:44px;height:44px;border-radius:50%;background:#25D366;display:grid;place-items:center"><svg width="18" height="18" viewBox="0 0 720 720" aria-hidden="true"><path fill="#FFFFFF" d="M360,0C161.18,0,0,161.18,0,360c0,65.41,17.45,126.75,47.94,179.61L0,720l187.02-44.21c51.34,28.18,110.28,44.21,172.98,44.21,198.82,0,360-161.18,360-360S558.82,0,360,0ZM360,655.52c-60.17,0-116.13-17.98-162.82-48.87l-110.49,28.14,30.99-105.61c-33.53-47.93-53.2-106.26-53.2-169.19,0-163.21,132.31-295.52,295.52-295.52s295.52,132.31,295.52,295.52-132.31,295.52-295.52,295.52Z"></path><path fill="#FFFFFF" d="M444.35,407.52l87.1,41.06c4,1.88,6.56,5.94,6.2,10.34-.94,11.46-5.54,34.43-26.13,55.02-58.12,58.12-162.49-7.64-166.74-10.18-25.67-13.79-50.06-32.24-73.19-55.36-23.12-23.12-41.58-47.52-55.37-73.19-2.55-4.24-68.31-108.61-10.18-166.74,20.59-20.59,43.56-25.19,55.02-26.13,4.41-.36,8.46,2.2,10.34,6.2l41.07,87.1c1.94,4.12,1.09,9.02-2.13,12.24l-30.61,30.61c-6.62,6.62-8.56,16.93-4,25.11,11.17,20.03,26.19,39.32,43.59,57.07,17.75,17.4,37.04,32.43,57.07,43.59,8.18,4.56,18.48,2.62,25.11-4l30.61-30.61c3.22-3.22,8.12-4.08,12.24-2.13Z"></path></svg></span></a>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"headline":{"editor":"enum","default":"A","options":["A","B","C"]},"$preview":{"width":1440,"height":9900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { step: 1, qty: { bulb: 4, fan: 2, tv: 1, fridge: 1 }, hours: 8, loc: '', fuel: 100000, tier: 'standard', sent: false, warnNone: false, feat: 0, how: 0, t: 0 };
+  }
+  componentDidMount() {
+    const start = Date.now();
+    const tick = () => {
+      const t = Math.min(1, (Date.now() - start) / 1400);
+      this.setState({ t: t });
+      if (t < 1) this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount() { if (this.raf) cancelAnimationFrame(this.raf); }
+  setQty(id, v) { this.setState({ qty: Object.assign({}, this.state.qty, { [id]: v }), sent: false, warnNone: false }); }
+  renderVals() {
+    const hv = this.props.headline ?? 'A';
+    const s = this.state;
+    const ease = 1 - Math.pow(1 - s.t, 3);
+    const fmt = (n) => '₦' + Math.round(n).toLocaleString('en-NG');
+    const A = [
+      { id: 'bulb', name: 'Light bulbs', sh: 'bulbs', w: 10, d: 1 }, { id: 'fan', name: 'Fans', sh: 'fans', w: 70, d: 1 },
+      { id: 'tv', name: 'TV', sh: 'TV', w: 100, d: 1 }, { id: 'fridge', name: 'Fridge', sh: 'fridge', w: 150, d: 0.5 },
+      { id: 'freezer', name: 'Freezer', sh: 'freezer', w: 200, d: 0.5 }, { id: 'laptop', name: 'Laptop', sh: 'laptop', w: 65, d: 1 },
+      { id: 'ac1', name: 'AC 1HP', sh: '× 1HP AC', w: 900, d: 1 }, { id: 'ac15', name: 'AC 1.5HP', sh: '× 1.5HP AC', w: 1300, d: 1 },
+      { id: 'pump', name: 'Pumping machine', sh: 'pump', w: 750, d: 1, fh: 1 }, { id: 'micro', name: 'Microwave', sh: 'microwave', w: 1000, d: 1, fh: 0.25 },
+      { id: 'iron', name: 'Pressing iron', sh: 'iron', w: 1000, d: 1, fh: 0.5, warn: true }
+    ];
+    let peak = 0, daily = 0, items = 0; const parts = [];
+    A.forEach((a) => { const q = s.qty[a.id] || 0; if (!q) return; items += q; peak += a.w * q; daily += a.w * q * a.d * (a.fh != null ? a.fh : s.hours); parts.push(q + ' ' + a.sh); });
+    const inv = [1.5, 3, 5, 7.5, 10].find((x) => x >= peak * 1.3 / 1000 / 0.8) || 10;
+    const bat = [2.5, 5, 7.5, 10, 15, 20].find((x) => x >= daily / 0.8 / 1000) || 20;
+    const pc = Math.max(1, Math.ceil((daily * 1.25 / 4.5) / 550));
+    const invP = { 1.5: 350000, 3: 650000, 5: 1100000, 7.5: 1600000, 10: 2100000 };
+    const base = invP[inv] + bat * 450000 + pc * 180000 + 250000;
+    const T = [{ id: 'basic', name: 'Basic', m: 1.0, desc: 'Good-value brands' }, { id: 'standard', name: 'Standard', m: 1.2, desc: 'Trusted mid-range brands' }, { id: 'premium', name: 'Premium', m: 1.45, desc: 'Top brands, longest warranty' }];
+    const tiers = T.map((t) => { const on = s.tier === t.id; return { name: t.name, desc: t.desc, price: fmt(base * t.m), monthly: fmt(base * t.m * 1.15 / 12), on: on, style: on ? 'border:2px solid #0E1A14;background:#C5F05A;' : 'border:2px solid #E6E9E4;background:#FFFFFF;', pick: () => this.setState({ tier: t.id }) }; });
+    const sel = T.find((t) => t.id === s.tier) || T[1];
+    const selPrice = base * sel.m;
+    const IMG = {bulb: ['/_blob/13bcc0d9c6aff41250f371a34a3ae73b', 'c'],fan: ['/_blob/dce448b7bf1688cd488da04f984f19fe', 'k'],tv: ['/_blob/04f90e309a1a9d5fb4d0ffad84c5797d', 'c'],fridge: ['/_blob/d2f50a2ee5dde63c7833e5418f09e5c5', 'c'],freezer: ['/_blob/ba1ae0674b87e836666dda69a759200e', 'k'],laptop: ['/_blob/e4484ea556e9e57711ca5dc6a9d79e5b', 'c'],ac1: ['/_blob/e88672842a7ba7ad03339776d10959bf', 'k'],ac15: ['/_blob/c1b9461f5a6377817460d54632abb5e6', 'k'],pump: ['/_blob/9e1ce2fbfd3e7ec3238c46d75eab34b4', 'k'],micro: ['/_blob/3c28f3df78a73087a11b3ec3f22faadd', 'k'],iron: ['/_blob/f70c07eb46b6a53921023e51abb501b2', 'k']};
+    const apps = A.map((a) => { const q = s.qty[a.id] || 0; const im = IMG[a.id]; const cut = im[1] === 'k'; return { name: a.name, qty: q, on: q > 0, warn: !!a.warn, wl: a.w >= 1000 ? (a.w / 1000) + ' kW' : a.w + ' W', img: im[0],
+      imgStyle: cut ? 'object-fit:contain;padding:10px;mix-blend-mode:multiply;' : 'object-fit:cover;',
+      imgBg: q > 0 ? 'background:#EEF8D6;' : 'background:#F3F5F1;',
+      tileStyle: q > 0 ? 'border:1.5px solid #0E1A14;background:#FFFFFF;box-shadow:0 0 0 4px #C5F05A;' : 'border:1.5px solid #E6E9E4;background:#FFFFFF;',
+      inc: () => this.setQty(a.id, q + 1), dec: () => this.setQty(a.id, Math.max(0, q - 1)) }; });
+    const chip = (on) => on ? 'border:1.5px solid #0E1A14;background:#0E1A14;color:#FFFFFF;' : 'border:1.5px solid #E6E9E4;background:#FFFFFF;color:#0E1A14;';
+    const hourChips = [4, 8, 12, 24].map((h) => ({ label: h === 24 ? '24h (overnight)' : h + 'h', on: s.hours === h, style: chip(s.hours === h), pick: () => this.setState({ hours: h }) }));
+    const fuelChips = [[0, 'No generator'], [50000, '₦50k'], [100000, '₦100k'], [200000, '₦200k+']].map((f) => ({ label: f[1], on: s.fuel === f[0], style: chip(s.fuel === f[0]), pick: () => this.setState({ fuel: f[0] }) }));
+    const states = [['', 'Choose your state'], ['Lagos', 'Lagos'], ['Abuja (FCT)', 'Abuja (FCT)'], ['Ogun', 'Ogun'], ['Oyo', 'Oyo'], ['Rivers', 'Rivers'], ['Kano', 'Kano'], ['Enugu', 'Enugu'], ['Delta', 'Delta'], ['Other', 'Other state']].map((x) => ({ v: x[0], l: x[1] }));
+    const dot = (on) => 'width:' + (on ? '18px' : '7px') + ';height:7px;border-radius:999px;background:' + (on ? '#0E1A14' : '#DDE2DA') + ';display:block;transition:width .3s ease';
+    const specs = inv + 'kVA inverter · ' + bat + 'kWh lithium battery · ' + pc + ' × 550W panels';
+    const months = s.fuel > 0 ? Math.round(selPrice / s.fuel) : 0;
+    const F = [
+      ['Trust', 'Proof you’re legit', 'Real installation gallery, dealer certificates, warranty info and reviews that make you the safe choice.'],
+      ['Quotes', 'Instant quotes', 'Customers pick their appliances and get a recommended system and price.'],
+      ['Payments', 'Pay small small', 'Every quote shows a monthly instalment option, so price stops being a deal-breaker.'],
+      ['Quotes', 'Savings calculator', 'Shows customers how fast solar pays for itself compared with their generator fuel.'],
+      ['Prices', 'Easy price updates', 'Prices changed? Update once, every quote updates.'],
+      ['After-sales', 'Customers who come back', 'Maintenance bookings and warranty registration that bring customers back.'],
+      ['Get found', 'Get found on Google', 'Show up when people search “solar installer near me”.'],
+      ['Distributors', 'Catalogue + trade portal', 'Online catalogue with stock status and a trade portal for installers to order in bulk.']
+    ];
+    const features = F.map((f, i) => { const on = s.feat === i; return { n: '0' + (i + 1), title: f[1], text: f[2], on: on, sign: on ? '−' : '+',
+      style: on ? 'border:1.5px solid #C5F05A;background:#F6FBEA;' : 'border:1.5px solid #E6E9E4;background:#FFFFFF;',
+      iconStyle: on ? 'background:#C5F05A;color:#0E1A14;' : 'background:#F3F5F1;color:#5F6B65;', pick: () => this.setState({ feat: i }) }; });
+    const S = [['Chat with me on WhatsApp', 'Tell me about your business.'], ['15-minute plan call', 'We agree on features and pricing.'], ['I design and build', 'You review designs before anything goes live.'], ['Launch + training', 'I show you how to update prices and manage quotes.']];
+    const steps = S.map((x, i) => ({ n: '0' + (i + 1), title: x[0], text: x[1], on: s.how === i, style: s.how === i ? 'background:#C5F05A;border-radius:22px;' : 'background:transparent;', cls: 'st' + (i + 1), pick: () => this.setState({ how: i }) }));
+    const ringPct = Math.min(100, Math.round(s.hours / 24 * 100));
+    const waMsg = 'New solar quote request\nName: Tunde A.\nLocation: ' + (s.loc || 'Not given') + '\nAppliances: ' + parts.join(', ') + '\nBackup: ' + s.hours + ' hours\nRecommended: ' + specs + '\nPackage chosen: ' + sel.name + ' — ' + fmt(selPrice) + ' (or ' + fmt(selPrice * 1.15 / 12) + '/month)\nSent from Sunrise Solar website';
+    return {
+      hA: hv === 'A', hB: hv === 'B', hC: hv === 'C',
+      mw: Math.round(803 * ease), growth: Math.round(141 * ease), shops: Math.round(200 * ease),
+      apps: apps, hourChips: hourChips, fuelChips: fuelChips, states: states, tiers: tiers, features: features, steps: steps,
+      featTag: F[s.feat][0], featTitle: F[s.feat][1], featN: '0' + (s.feat + 1),
+      loc: s.loc, onLoc: (e) => this.setState({ loc: e.target.value }),
+      s1: s.step === 1, s2: s.step === 2, showResult: s.step === 3 && !s.sent, showSent: s.step === 3 && s.sent,
+      stepLabel: 'Step ' + s.step + ' of 3', dot1: dot(s.step === 1), dot2: dot(s.step === 2), dot3: dot(s.step === 3),
+      itemsLabel: items ? items + ' items · about ' + (peak >= 1000 ? (peak / 1000).toFixed(1) + ' kW' : peak + ' W') + ' at peak' : 'Nothing picked yet',
+      noneSelected: s.warnNone, hasItems: items > 0, invLabel: inv + 'kVA',
+      toStep1: () => this.setState({ step: 1 }),
+      toStep2: () => items ? this.setState({ step: 2, sent: false }) : this.setState({ warnNone: true }),
+      toStep3: () => this.setState({ step: 3, sent: false }),
+      hours: s.hours, ring: 'conic-gradient(#0F3B2C 0 ' + ringPct + '%,#E6E9E4 ' + ringPct + '% 100%)',
+      plainLine: 'This can run everything you picked for ' + (s.hours === 24 ? 'all day and night.' : 'about ' + s.hours + ' hours.'),
+      specs: specs, hasFuel: s.fuel > 0,
+      savingsLine: 'You’d save about ' + fmt(s.fuel) + '/month on fuel. Pays for itself in about ' + months + ' months.',
+      send: () => this.setState({ sent: true }), restart: () => this.setState({ step: 1, sent: false }), waMsg: waMsg
+    };
+  }
+}
+</script>
+</body>
+</html>
